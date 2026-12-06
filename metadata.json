@@ -1,0 +1,6 @@
+{
+  "name": "RJ CAR RACING 3D",
+  "description": "3D highway & circuit car racing game featuring 60 cars, 60 levels across 5 environments, garage upgrades, realistic collision-safe traffic, and responsive mobile landscape touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
